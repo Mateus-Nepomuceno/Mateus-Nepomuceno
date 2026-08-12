@@ -4,8 +4,8 @@ Desenvolvedor. Construo APIs, aplicações web e projetos com inteligência arti
 
 Spring Boot, Django e IA, o que fizer mais sentido para tirar a ideia do papel.
 
-> Atualmente desenvolvendo: Verdia e Totaliza+.
 > Graduando em Engenharia de Software @ **UNEB**.
+> Atualmente desenvolvendo: Verdia e Totaliza+.
 
 ## Habilidades
 
