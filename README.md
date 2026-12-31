@@ -8,8 +8,6 @@ Spring Boot, Django e IA, o que fizer mais sentido para tirar a ideia do papel.
 > Desenvolvedor @ **Tecno System EJ**.<br>
 > Atualmente desenvolvendo: **MCR**, **Verdia** e **Aerodo**.
 
-[LinkedIn](https://www.linkedin.com/in/mateus-nepomuceno) - [E-mail](mailto:mateusnepomuceno2000@gmail.com)
-
 ## Habilidades
 
 <div align="center">
