@@ -4,7 +4,7 @@ Construo aplicações web e mobile, projetos com inteligência artificial e algu
 
 Spring Boot, Django e IA, o que fizer mais sentido para tirar a ideia do papel.
 
-> Graduando em Engenharia de Software @ **UNEB**.<br>
+> Graduando em Engenharia de Software @ **UNEB**.
 > Desenvolvedor @ **Tecno System EJ**.<br>
 > Atualmente desenvolvendo: **MCR**, **Verdia** e **Aerodo**.
 
